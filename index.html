@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MasterFit | Inicio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <nav class="navbar navbar-expand-sm navbar-dark mf-navbar sticky-top">
+      <div class="container">
+        <a class="navbar-brand mf-brand" href="index.html">MASTER<span>FIT</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mfNav" aria-controls="mfNav" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mfNav">
+          <ul class="navbar-nav ms-auto text-uppercase">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="views/galeria.html">Portafolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="views/contacto.html">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. CARRUSEL (5 imágenes, solo visible en pantallas lg y superiores) -->
+    <section class="mf-hero d-none d-lg-block">
+      <div id="mfCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#mfCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#mfCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#mfCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          <button type="button" data-bs-target="#mfCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+          <button type="button" data-bs-target="#mfCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Zona de pesas de MasterFit">
+            <div class="carousel-caption">
+              <h1 class="mf-hero-title">SUPERA TU<br>LÍMITE ANTERIOR</h1>
+              <a href="views/contacto.html" class="btn btn-mf-primary btn-lg mt-2">Inscríbete ahora</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Entrenamiento funcional">
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Clase grupal en MasterFit">
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Zona de cardio">
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Entrenamiento personalizado">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#mfCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#mfCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- SERVICIOS (4 CARDS) -->
+    <section class="mf-section-services">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="mf-eyebrow">MasterFit</span>
+          <h2 class="mf-section-title">NUESTROS SERVICIOS</h2>
+          <p class="mf-lead mf-services-intro">
+            Entrenamiento de fuerza, clases guiadas y acompañamiento personalizado, todo en un mismo
+            espacio pensado para que tu progreso sea medible desde el primer día.
+          </p>
+        </div>
+        <div class="row g-4">
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="card mf-card h-100">
+              <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Zona de musculación">
+              <div class="card-body">
+                <h3 class="card-title">Zona Musculación</h3>
+                <p class="card-text">Máquinas de última generación y área de peso libre para todos los niveles de fuerza.</p>
+                <a href="#" class="btn btn-mf-outline">Ver más</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="card mf-card h-100">
+              <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Clases grupales">
+              <div class="card-body">
+                <h3 class="card-title">Clases Grupales</h3>
+                <p class="card-text">Spinning, funcional y HIIT en sesiones guiadas para entrenar en comunidad.</p>
+                <a href="#" class="btn btn-mf-outline">Ver más</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="card mf-card h-100">
+              <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Entrenador personal">
+              <div class="card-body">
+                <h3 class="card-title">Entrenador Personal</h3>
+                <p class="card-text">Planes 100% personalizados con seguimiento semanal de tu evolución.</p>
+                <a href="#" class="btn btn-mf-outline">Ver más</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="card mf-card h-100">
+              <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Zona cardio y spa">
+              <div class="card-body">
+                <h3 class="card-title">Zona Cardio & Spa</h3>
+                <p class="card-text">Cardio de bajo impacto seguido de sauna y zona de relajación muscular.</p>
+                <a href="#" class="btn btn-mf-outline">Ver más</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!--  PREGUNTAS FRECUENTES -->
+    <section class="mf-section-faq">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="text-center mb-5">
+              <span class="mf-eyebrow">Antes de inscribirte</span>
+              <h2 class="mf-section-title">PREGUNTAS FRECUENTES</h2>
+            </div>
+
+            <div class="accordion" id="mfFaqAccordion">
+
+              <div class="accordion-item">
+                <h3 class="accordion-header" id="mfFaqHeading1">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#mfFaqBody1" aria-expanded="true" aria-controls="mfFaqBody1">
+                    ¿Necesito experiencia previa para inscribirme?
+                  </button>
+                </h3>
+                <div id="mfFaqBody1" class="accordion-collapse collapse show" role="region" aria-labelledby="mfFaqHeading1" data-bs-parent="#mfFaqAccordion">
+                  <div class="accordion-body">
+                    No, en MasterFit trabajamos con personas de todos los niveles. Tu primera semana
+                    incluye una valoración inicial con un entrenador para definir un plan acorde a tu
+                    condición física actual.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header" id="mfFaqHeading2">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mfFaqBody2" aria-expanded="false" aria-controls="mfFaqBody2">
+                    ¿Qué incluye la membresía mensual?
+                  </button>
+                </h3>
+                <div id="mfFaqBody2" class="accordion-collapse collapse" role="region" aria-labelledby="mfFaqHeading2" data-bs-parent="#mfFaqAccordion">
+                  <div class="accordion-body">
+                    Acceso libre a la zona de musculación y cardio, todas las clases grupales del
+                    horario semanal y una sesión mensual de seguimiento con un entrenador personal.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header" id="mfFaqHeading3">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mfFaqBody3" aria-expanded="false" aria-controls="mfFaqBody3">
+                    ¿Puedo cancelar o pausar mi membresía?
+                  </button>
+                </h3>
+                <div id="mfFaqBody3" class="accordion-collapse collapse" role="region" aria-labelledby="mfFaqHeading3" data-bs-parent="#mfFaqAccordion">
+                  <div class="accordion-body">
+                    Sí, puedes pausar tu membresía hasta dos veces al año por motivos de salud o viaje,
+                    y cancelarla en cualquier momento sin penalización, avisando con 5 días de anticipación.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header" id="mfFaqHeading4">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mfFaqBody4" aria-expanded="false" aria-controls="mfFaqBody4">
+                    ¿Ofrecen clases de prueba gratuitas?
+                  </button>
+                </h3>
+                <div id="mfFaqBody4" class="accordion-collapse collapse" role="region" aria-labelledby="mfFaqHeading4" data-bs-parent="#mfFaqAccordion">
+                  <div class="accordion-body">
+                    Sí, la primera clase grupal es gratuita. Solo necesitas escribirnos desde la página
+                    de contacto para reservar tu cupo.
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="mf-footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6">
+          <h2 class="mf-footer-brand">MASTER<span>FIT</span></h2>
+          <p>Gimnasio moderno enfocado en fuerza, rendimiento y bienestar. Tu mejor versión empieza aquí.</p>
+          <a href="#" class="mf-footer-link">Aviso Legal</a>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h3>Enlaces</h3>
+          <ul class="list-unstyled mf-footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="views/galeria.html">Portafolio</a></li>
+            <li><a href="views/contacto.html">Contacto</a></li>
+            <li><a href="#">Aviso Legal</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-12">
+          <h3>Síguenos</h3>
+          <div class="mf-social">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.6 1.6-1.6h1.7V3.2C16.5 3.1 15.4 3 14.2 3c-2.6 0-4.4 1.6-4.4 4.5v2.3H7v3.2h2.8v8h3.7z"/></svg>
+            </a>
+            <a href="https://www.twitter.com" target="_blank" rel="noopener" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M22 5.9c-.7.3-1.5.6-2.3.7.8-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7A11.6 11.6 0 0 1 3.4 4.6a4.1 4.1 0 0 0 1.3 5.5c-.7 0-1.3-.2-1.9-.5v.1c0 2 1.4 3.6 3.3 4a4.1 4.1 0 0 1-1.9.1 4.1 4.1 0 0 0 3.8 2.8A8.2 8.2 0 0 1 2 18.4a11.6 11.6 0 0 0 6.3 1.8c7.5 0 11.7-6.3 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2.1z"/></svg>
+            </a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2.2c2.7 0 3 0 4 .1 1 0 1.7.2 2.3.4.6.3 1.1.6 1.6 1.1.5.5.8 1 1.1 1.6.2.6.4 1.3.4 2.3.1 1 .1 1.3.1 4s0 3-.1 4c0 1-.2 1.7-.4 2.3-.3.6-.6 1.1-1.1 1.6-.5.5-1 .8-1.6 1.1-.6.2-1.3.4-2.3.4-1 .1-1.3.1-4 .1s-3 0-4-.1c-1 0-1.7-.2-2.3-.4-.6-.3-1.1-.6-1.6-1.1-.5-.5-.8-1-1.1-1.6-.2-.6-.4-1.3-.4-2.3-.1-1-.1-1.3-.1-4s0-3 .1-4c0-1 .2-1.7.4-2.3.3-.6.6-1.1 1.1-1.6.5-.5 1-.8 1.6-1.1.6-.2 1.3-.4 2.3-.4 1-.1 1.3-.1 4-.1zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-8.4a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <hr class="mf-footer-rule">
+      <p class="mf-copy">© 2026 MasterFit. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
